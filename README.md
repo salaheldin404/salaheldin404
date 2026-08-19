@@ -6,7 +6,7 @@ Full Stack Developer
 specializing in Next.js, Node.js, TypeScript, and PostgreSQL. Experienced in building scalable web applications, designing REST APIs, implementing authentication systems, and developing production-ready products with modern architectures.
 
 * 🌍  I'm based in Egypt
-* ✉️  You can contact me at [salahlala303@gmail.com](mailto:salahlala303@gmail.com)
+* ✉️  You can contact me at [salahlala303@gmail.com](mailto:salaheldien404@gmail.com)
 
 
 # 💻 Tech Stack:
