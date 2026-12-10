@@ -3,7 +3,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 
 Full Stack Developer
 --------------------
-specializing in Next.js, Node.js, TypeScript, and PostgreSQL. Experienced in building scalable web applications, designing REST APIs, implementing authentication systems, and developing production-ready products with modern architectures.
+Full Stack Developer (Next.js, Node.js, TypeScript, PostgreSQL) building modern web applications, REST APIs, and AI-powered tools.
 
 * 🌍  I'm based in Egypt
 * ✉️  You can contact me at [salaheldien404@gmail.com](mailto:salaheldien404@gmail.com)
